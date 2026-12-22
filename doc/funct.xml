@@ -1,7 +1,7 @@
 <Chapter Label="Funct">
 <Heading>&UnitLib; functions</Heading>
 
-Since the main purpose of &UnitLib; is the date storage,
+Since the main purpose of &UnitLib; is the data storage,
 it has only two main user functions to read the 
 description of <M>V(KG)</M> for the given catalogue number of <M>G</M> 
 in the Small Groups Library of the &GAP; system, and to save the 
@@ -43,7 +43,7 @@ Examples below contain some functions from the &LAGUNA; package
    </Returns>	 
    <Description>
          Let <A>s</A> be a power of prime <M>p</M> and
-	 <A>n</A> is an integer from <C>[ 1 .. NrSmallGroups(s) ]</C>.
+	 <A>n</A> be an integer from <C>[ 1 .. NrSmallGroups(s) ]</C>.
 	 Then <C>PcNormalizedUnitGroupSmallGroup(<A>s</A>,<A>n</A>)</C> 
 	 returns the normalized unit group <M>V(KG)</M> 
 	 of the modular group algebra <M>KG</M>, where
@@ -118,7 +118,7 @@ gap> IdGroup(G1);
 ]]></Example>
 
 If the first argument <A>s</A> (the order of a group) is not a power of 
-prime, an error message will appear.
+a prime, an error message will appear.
 If <A>s</A> is greater than 243, you will get a warning telling that
 the library does not contain <M>V(KG)</M> for <M>G</M> of such order, 
 and you can use only data that you already stored in your 
@@ -126,7 +126,7 @@ and you can use only data that you already stored in your
 <Ref Func="SavePcNormalizedUnitGroup" />.
 <P/>
 
-It is worth to mention that for some groups of order 243, the construction 
+It is worth mentioning that for some groups of order 243, the construction 
 of the normalized unit group using <C>PcNormalizedUnitGroupSmallGroup</C> 
 already requires some noticeable amount of time. For example, it took 
 about 166 seconds of CPU time to compute 
@@ -164,15 +164,15 @@ on Intel Xeon 3.4 GHz with 2048 KB cache.
 	 for such orders you can use only those groups that were
 	 already computed by the user and saved to the 
 	 <File>unitlib/userdata</File> directory. 
-	 If there will be no such file there, you will get an error
+	 If there is no such file there, you will get an error
 	 message, otherwise the computation will begin.
 	 <P/>
-	 If the order of <A>G</A> is less or equal than 243, then
+	 If the order of <A>G</A> is less than or equal to 243, then
 	 the file will be created in the <File>unitlib/userdata</File>
 	 directory, but &UnitLib; will continue to use the file
 	 with the same name from the appropriate directory in 
 	 <File>unitlib/data</File>. You can compare these two files 
-	 to make it sure that they are the same.
+	 to make sure that they are the same.
 	 <P/>
 	 <B>NOTE THAT:</B> 
 	 <P/>
@@ -181,7 +181,7 @@ on Intel Xeon 3.4 GHz with 2048 KB cache.
 	 <P/>
 	 2. The argument should be a group from the &GAP; Small Groups Library
 	 constructed with the help of <C>SmallGroup(s,n)</C>, otherwise
-	 the date consistency may be lost.
+	 the data consistency may be lost.
 	 <P/>
 	 <Ref Func="ParSavePcNormalizedUnitGroup" /> works in the same
 	 way, but uses the function <C>ParPcNormalizedUnitGroup</C> to

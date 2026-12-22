@@ -9,7 +9,7 @@ The  pc-presentation  of  the  group  V(KG)  can be computed  using  the  GAP
 package  LAGUNA  (https://gap-packages.github.io/laguna/),  but for groups of
 orders 64 and more this computation already takes a lot of time.
 
-The UnitLib package  is an extension  of the LAGUNA package  that is aimed on 
+The UnitLib package  is an extension  of the LAGUNA package  that is aimed at 
 this problem.  It contains the library  of normalized unit groups  of modular 
 group algebras of  finite p-groups  over the field of p elements. This allows 
 the user  to retrieve the  pre-computed group from the library instead of the 
